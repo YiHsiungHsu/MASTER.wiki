@@ -1,1 +1,1 @@
-**MASTER** is a short for **M**ulti-component **A**xionic **S**pectral computation **T**ool and **E**volutionary **R**ecord. MASTER provides an efficient way to compute the spectrum in Multi-component axionic universes.
+**MASTER** is a short for **M**ulti-component **A**xionic **S**pectral computation **T**ool and **E**volutionary **R**ecord. MASTER is a MATLAB code which provides an efficient way to compute the spectrum in Multi-component axionic universes.
