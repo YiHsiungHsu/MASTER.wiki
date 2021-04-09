@@ -1,0 +1,1 @@
+MASTER is **M**ulti-component **A**xionic **S**pectral computation **T**ool and **E**volutionary **R**ecord. Master provides an efficient way to compute the spectrum in single and two-component axionic universes. Master can also compute the evolution history of axionic perturbation for a single mode.
