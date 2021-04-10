@@ -1,0 +1,6 @@
+In this page, we provide some inline adjustment in the main functions. Please inform us if there is anything you want to adjust but couldn't easily find it.
+# Transition Slope
+As mentioned in the paper, we find that the calculation for two-axion universe may be hard to find the correct peak of the mass oscillation at the first transition. This problem mostly happens around 1k_c. Our resolution was to give the density an additional slope to compensate the original large slope. To adjust this slope, there is a `p` parameter under the comment line ` % set power so that find peak could work properly at transition`. One can adjust the `p`, which adjust the power of multiplied function, to make the program find the desired peak. The best way to do this is adjusting it at the evolutionary run, `run*active.m`, to see if the `p` works and then put it into the spectral computation.
+
+# Initial Conditions
+Initial conditions are indicated by the comment `% ...IC`. One can adjust them by add higher order terms.
