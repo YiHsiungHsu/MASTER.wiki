@@ -54,5 +54,5 @@ Note that the k is in the unit of k_c22 (critical wavenumber for 10^-22 eV axion
 * `T_CMB` -- current CMB temperature in eV
 * `BE` -- Rydberg constant in eV
 
-# Output File Name
+## Output File Name
 This is put at the end of the code. One can adjust it for convenience.
