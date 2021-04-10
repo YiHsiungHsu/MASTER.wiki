@@ -1,4 +1,4 @@
-A more detailed description of the files in `Single_Axion_active`.
+A more detailed description of the files in `Single_Axion_active` is presented here.
 
 # Main functions
 * `run_Axion_active.m`: the code for calculating the evolution of perturbations in a single axion universe
