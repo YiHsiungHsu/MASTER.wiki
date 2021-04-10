@@ -15,4 +15,4 @@ MASTER is fast, accurate and easy to use in providing linear spectra in axionic 
 It's best to start with [Start a Run](https://github.com/YiHsiungHsu/MASTER/wiki/Start-a-Run). To learn more details about the physics of our code, please refer to our paper [2012.07602](https://arxiv.org/abs/2012.07602).
 
 # Contact
-Author: Yi-Hsiung Hsu ([arthurhsu3388@gmail.com](arthurhsu3388@gmail.com))
+Yi-Hsiung Hsu ([arthurhsu3388@gmail.com](arthurhsu3388@gmail.com))
